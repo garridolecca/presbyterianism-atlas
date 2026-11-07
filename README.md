@@ -18,7 +18,7 @@ Interactive historical atlas of Presbyterian heritage from Scotland to the world
 
 - ArcGIS Maps SDK for JavaScript 5.0
 - Calcite Design System
-- CartoDB Positron basemap tiles
+- Esri World Light Gray Canvas basemap tiles (no API key required)
 - Google Fonts (Cinzel + Inter)
 - Vanilla JavaScript (ES Modules)
 
